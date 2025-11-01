@@ -1,0 +1,26 @@
+spring:
+  config:
+    name: project2
+  datasource:
+      url: jdbc:postgresql://localhost:5432/springdb?sslmode=disable
+      username: postgres
+      password: "1"
+      driver-class-name: org.postgresql.Driver
+      hikari:
+        connection-timeout: 30000
+        maximum-pool-size: 10
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql:
+server:
+  port: 8080
+
+
+
+
